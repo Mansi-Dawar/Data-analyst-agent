@@ -1,0 +1,10 @@
+{
+  "company": "Tech Corp",
+  "year": 2024,
+  "records": [
+    {"Month": "Jan", "Sales": 150, "Revenue": 45000},
+    {"Month": "Feb", "Sales": 200, "Revenue": 60000},
+    {"Month": "Mar", "Sales": 180, "Revenue": 54000},
+    {"Month": "Apr", "Sales": 220, "Revenue": 66000}
+  ]
+}

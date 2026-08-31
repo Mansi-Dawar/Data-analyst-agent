@@ -1,0 +1,11 @@
+﻿streamlit
+pandas
+openpyxl
+pypdf
+pdfplumber
+matplotlib
+python-dotenv
+langgraph
+langsmith
+groq
+ddgs
